@@ -7,7 +7,7 @@
 
 - 🌱 I’m currently learning **php and other languages**
 
-- 💬 Ask me about **C++, Python, React**
+- 💬 Ask me about **Python, C++, Javascript**
 
 - 📫 How to reach me **guptasanskarsg@gmail.com**
 
