@@ -2,6 +2,13 @@
 
 **Backend & Full-Stack Developer**
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
 I build APIs and web applications with Python, Django and Node.js. My work includes authentication, database workflows, and payment, email and SMS integrations.
 
 At Quess Corp Ltd. (client: Ethara.ai), I work on environments and automated tests for evaluating AI coding agents. Previously, I developed backend features for government compliance applications for CPCB.
